@@ -6,7 +6,7 @@ Tworzy węzeł źródła i sterowania.
 ## 2. add_two_ints_client.cpp
 Plik wygenerowany przez tutorial.
 
-3. add_two_ints_server.cpp
+## 3. add_two_ints_server.cpp
 Plik wygenerowany przez tutorial.
 
 ## 4. turtle.cpp
@@ -14,6 +14,9 @@ Sterowanie żółwiem.
 
 ## 5. CMakeLists.txt
 Tworzy cały pakiet.
+
+## 6. talker.cpp
+Plik źródłowy programu sterującego zawierający instrukcje przetwarzające wejścia z klawiatury na dane wyjściowe do środowiska z żółwiem.
 
 # Uruchomienie:
 * Uruchomić pierwszy terminal wykonując kolejno kroki poprzedzając instrukcją `cd ~/catkin_ws`.
