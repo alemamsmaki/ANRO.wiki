@@ -3,21 +3,24 @@
 ## 1. turtle.launch
 Tworzy węzeł źródła i sterowania.
 
-## 2. add_two_ints_client.cpp, add_two_ints_server.cpp
-Pliki wygenerowane przez tutorial.
+## 2. add_two_ints_client.cpp
+Plik wygenerowany przez tutorial.
 
-## 3. turtle.cpp
+3. add_two_ints_server.cpp
+Plik wygenerowany przez tutorial.
+
+## 4. turtle.cpp
 Sterowanie żółwiem.
 
-## 4. Cmake
+## 5. CMakeLists.txt
 Tworzy cały pakiet.
 
 # Uruchomienie:
-* Uruchomić pierwszy terminal wykonując kolejno kroki poprzedzając instrukcją `~/catkin_ws`.
+* Uruchomić pierwszy terminal wykonując kolejno kroki poprzedzając instrukcją `cd ~/catkin_ws`.
 Wykonać polecenie `source ./devel/setup.bash`, zainicjować przestrzeń roboczą poleceniem `catkin_make`, uruchomić roscore `roscore`.
-* Uruchomić drugi terminal wykonując kolejno kroki poprzedzając instrukcją `~/catkin_ws`.
+* Uruchomić drugi terminal wykonując kolejno kroki poprzedzając instrukcją `cd ~/catkin_ws`.
 Następnie `source . / devel / setup.bash`.
-* Uruchomić całość `roslaunch`, `beginner_tutorials`, `turtle.launch`.
+* Uruchomić całość `roslaunch` `beginner_tutorials` `turtle.launch`.
 
 # Sterowanie:
 * w - sterowanie do przodu
