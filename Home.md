@@ -1,0 +1,26 @@
+# Opis plików źródłowych:
+
+## 1. turtle.launch
+Tworzy węzeł źródła i sterowania.
+
+## 2. add_two_ints_client.cpp, add_two_ints_server.cpp
+Pliki wygenerowane przez tutorial.
+
+## 3. turtle.cpp
+Sterowanie żółwiem.
+
+## 4. Cmake
+Tworzy cały pakiet.
+
+# Uruchomienie:
+* Uruchomić pierwszy terminal wykonując kolejno kroki poprzedzając instrukcją `~/catkin_ws`.
+Wykonać polecenie `source ./devel/setup.bash`, zainicjować przestrzeń roboczą poleceniem `catkin_make`, uruchomić roscore `roscore`.
+* Uruchomić drugi terminal wykonując kolejno kroki poprzedzając instrukcją `~/catkin_ws`.
+Następnie `source . / devel / setup.bash`.
+* Uruchomić całość `roslaunch`, `beginner_tutorials`, `turtle.launch`.
+
+# Sterowanie:
+* w - sterowanie do przodu
+* s - sterowanie do tyłu
+* a - sterowanie w lewo
+* d - sterowanie w prawo
