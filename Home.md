@@ -19,7 +19,7 @@ Tworzy cały pakiet.
 Plik wygenerowany przez tutorial.
 
 ## 7. listener.cpp
-Plik wygenerowany przez tutorial. Program korzysta z biblioteki termios.h która zapewnia interfejs do obsługi asynchornicznej komunikacji z terminala. Używamy funkcji `tcgetattr` i `tcsetattr` oraz struktur `termios`. Np. jeśli odczytany za ich pomocą znak 'w', to do obiektu klasy `geometry_msgs::Twist` wpisujemy `msg.linear.x=2.0`, co oznacza ruch żółwia do przodu i publikujemy wiadomość.
+Plik wygenerowany przez tutorial.
 
 # Uruchomienie:
 * Uruchomić pierwszy terminal wykonując kolejno kroki poprzedzając instrukcją `cd ~/catkin_ws`.
