@@ -34,4 +34,5 @@ Następnie `source ./devel/setup.bash`.
 * a - sterowanie w lewo
 * d - sterowanie w prawo
 
-![](http://imgur.com/a/CyONf)
+# Graf sterowania:
+![](http://i.imgur.com/Z2JS9Vz.jpg)
