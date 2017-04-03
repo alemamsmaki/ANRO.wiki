@@ -24,7 +24,7 @@ Plik wygenerowany przez tutorial.
 # Uruchomienie:
 * Uruchomić pierwszy terminal wykonując kolejno kroki poprzedzając instrukcją `cd ~/catkin_ws`.
 Wykonać polecenie `source ./devel/setup.bash`, zainicjować przestrzeń roboczą poleceniem `catkin_make`, uruchomić roscore `roscore`.
-* Uruchomić drugi terminal, wpisać instrukcję `cd ~/catkin_ws`.
+* Uruchomić drugi terminal, wpisać instrukcję `cd ~/catkin_ws`, wykonać polecenie `source ./devel/setup.bash`.
 * Uruchomić całość w drugim terminalu `roslaunch` `beginner_tutorials` `turtle.launch`.
 
 # Sterowanie:
