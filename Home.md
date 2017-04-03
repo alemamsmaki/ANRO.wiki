@@ -33,3 +33,5 @@ Następnie `source ./devel/setup.bash`.
 * s - sterowanie do tyłu
 * a - sterowanie w lewo
 * d - sterowanie w prawo
+
+![](http://imgur.com/a/CyONf)
