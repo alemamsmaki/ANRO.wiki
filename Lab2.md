@@ -13,4 +13,6 @@ Stworzenie nowego pakietu, który ma za zadanie wizualizujemy robota w RVIZ, z u
 3. Aby uruchomić model z ruchomymi stawami wchodzimy do katalogu catkin_ws, wykonujemy source ./devel/setup.bash, wchodzimy do katalogu catkin_ws/src/beginner_tutorials/urdf oraz wpisujemy roslaunch beginner_tutorials ruchomy.launch
 # Diagram robota:
 ## Stawy zablokowane:
+![](http://i.imgur.com/vKoe5G2.png)
 ## Stawy ruchome:
+![](http://i.imgur.com/CWGF8Cd.png)
