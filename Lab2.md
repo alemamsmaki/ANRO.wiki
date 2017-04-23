@@ -17,8 +17,5 @@ Stworzenie nowego pakietu, który ma za zadanie zrealizować wizualizację robot
 ## Stawy zablokowane:
 ![](http://i.imgur.com/CWGF8Cd.png)
 # Diagram robota:
-## Stawy ruchome:
-![](http://i.imgur.com/emWgCbp.png)
-## Stawy zablokowane:
 ![](http://i.imgur.com/QpMvnA4.png)
 
