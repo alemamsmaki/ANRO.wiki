@@ -12,10 +12,10 @@ Stworzenie nowego pakietu, który ma za zadanie zrealizować wizualizację robot
 * Aby uruchomić model z zablokowanymi stawami wchodzimy do katalogu `catkin_ws`, wykonujemy `source ./devel/setup.bash`, wchodzimy do katalogu `catkin_ws/src/beginner_tutorials/urdf`, oraz wpisujemy `roslaunch beginner_tutorials zablokowany.launch`
 * Aby uruchomić model z ruchomymi stawami wchodzimy do katalogu `catkin_ws`, wykonujemy `source ./devel/setup.bash`, wchodzimy do katalogu `catkin_ws/src/beginner_tutorials/urdf` oraz wpisujemy `roslaunch beginner_tutorials ruchomy.launch`
 # Grafy komunikacji:
-## Stawy ruchome:
-![](http://i.imgur.com/vKoe5G2.png)
 ## Stawy zablokowane:
 ![](http://i.imgur.com/CWGF8Cd.png)
+## Stawy ruchome:
+![](http://i.imgur.com/vKoe5G2.png)
 # Diagram robota:
 ![](http://i.imgur.com/QpMvnA4.png)
 
