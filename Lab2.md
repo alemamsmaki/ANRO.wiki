@@ -17,5 +17,5 @@ Stworzenie nowego pakietu, który ma za zadanie zrealizować wizualizację robot
 ## Stawy ruchome:
 ![](http://i.imgur.com/vKoe5G2.png)
 # Diagram robota:
-![](http://i.imgur.com/QpMvnA4.png)
+![](http://i.imgur.com/kt5Qths.png)
 
