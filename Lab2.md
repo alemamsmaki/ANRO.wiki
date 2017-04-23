@@ -7,4 +7,10 @@ Stworzenie nowego pakietu, który ma za zadanie wizualizujemy robota w RVIZ, z u
 * **ruchomy.urdf** - model robota z ruchomymi stawami
 * **urdf.rviz** - plik konfiguracyjny do wizualizacji
 * **konwersja.cpp** - program przeliczający notację D-H na RPY
+# Uruchomienie:
+1. Aby uruchomić plik do konwersji D-H na RPY wchodzimy do katalogu catkin_ws/src/beginner_tutorials/src, kompilujemy plik poleceniem g++ konwersja.cpp i włączamy plik poleceniem ./a.out
+2. Aby uruchomić model z zablokowanymi stawami wchodzimy do katalogu catkin_ws, wykonujemy source ./devel/setup.bash, wchodzimy do katalogu catkin_ws/src/beginner_tutorials/urdf, oraz wpisujemy roslaunch beginner_tutorials zablokowany.launch
+3. Aby uruchomić model z ruchomymi stawami wchodzimy do katalogu catkin_ws, wykonujemy source ./devel/setup.bash, wchodzimy do katalogu catkin_ws/src/beginner_tutorials/urdf oraz wpisujemy roslaunch beginner_tutorials ruchomy.launch
 # Diagram robota:
+## Stawy zablokowane:
+## Stawy ruchome:
