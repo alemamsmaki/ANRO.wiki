@@ -9,8 +9,8 @@ Stworzenie nowego pakietu, który ma za zadanie zrealizować wizualizację robot
 * **konwersja.cpp** - program przeliczający notację D-H na RPY
 # Uruchomienie:
 * Aby uruchomić plik do konwersji D-H na RPY wchodzimy do katalogu `catkin_ws/src/beginner_tutorials/src`, kompilujemy plik poleceniem `g++ konwersja.cpp` i włączamy plik poleceniem `./a.out`
-* Aby uruchomić model z zablokowanymi stawami wchodzimy do katalogu `catkin_ws`, wykonujemy `source ./devel/setup.bash`, wchodzimy do katalogu `catkin_ws/src/beginner_tutorials/urdf`, oraz wpisujemy `roslaunch beginner_tutorials zablokowany.launch`
-* Aby uruchomić model z ruchomymi stawami wchodzimy do katalogu `catkin_ws`, wykonujemy `source ./devel/setup.bash`, wchodzimy do katalogu `catkin_ws/src/beginner_tutorials/urdf` oraz wpisujemy `roslaunch beginner_tutorials ruchomy.launch`
+* Aby uruchomić model z zablokowanymi stawami wchodzimy do katalogu `catkin_ws`, wykonujemy `source ./devel/setup.bash`, wchodzimy do katalogu `catkin_ws`, oraz wpisujemy `roslaunch beginner_tutorials zablokowany.launch`
+* Aby uruchomić model z ruchomymi stawami wchodzimy do katalogu `catkin_ws`, wykonujemy `source ./devel/setup.bash`, wchodzimy do katalogu `catkin_ws` oraz wpisujemy `roslaunch beginner_tutorials ruchomy.launch`
 # Grafy komunikacji:
 ## Stawy zablokowane:
 ![](http://i.imgur.com/CWGF8Cd.png)
