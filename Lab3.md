@@ -9,3 +9,5 @@ Stworzenie pakietu, który ma za zadanie rozwiązanie prostej kinematyki manipul
 # Uruchomienie:
 * Aby uruchomić odpowiedni węzeł wchodzimy do katalogu 'catkin_ws', wykonujemy 'source ./devel/setup.bash oraz wpisujemy odpowiednio 'roslaunch beginner_tutorials DKIN.launch', lub 'roslaunch beginner_tutorials KDLKIN.launch' lub 'roslaunch beginner_tutorials DKIN_KDLDKIN.launch', zależnie które węzły chcemy uruchomić.
 # Grafy komunikacji:
+## NON KDL:
+![](http://i.imgur.com/jHGQt6N.jpg)
