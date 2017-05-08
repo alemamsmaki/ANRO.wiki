@@ -13,3 +13,5 @@ Stworzenie pakietu, który ma za zadanie rozwiązanie prostej kinematyki manipul
 ![](http://i.imgur.com/jHGQt6N.jpg)
 ## KDL:
 ![](http://i.imgur.com/Ggi4wzy.jpg)
+## NON KDL i KDL:
+![](http://i.imgur.com/qC8woBn.jpg)
