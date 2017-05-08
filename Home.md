@@ -1,5 +1,5 @@
 # Laboratorium ANRO
 
 ## Autorzy:
-Sebastian Juszczyński
-Marcin Staszewski
+* Sebastian Juszczyński
+* Marcin Staszewski
