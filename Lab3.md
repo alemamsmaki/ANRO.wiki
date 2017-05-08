@@ -11,3 +11,5 @@ Stworzenie pakietu, który ma za zadanie rozwiązanie prostej kinematyki manipul
 # Grafy komunikacji:
 ## NON KDL:
 ![](http://i.imgur.com/jHGQt6N.jpg)
+## KDL:
+![](http://i.imgur.com/Ggi4wzy.jpg)
