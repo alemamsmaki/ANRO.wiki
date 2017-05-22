@@ -11,4 +11,4 @@ Stworzenie pakietu, który ma za zadanie wykonać interpolację ruchu.
 * Aby uruchomić interpolację manipulatora w nowym terminalu wpisujemy `rosrun beginner_tutorials JINT` oraz następnie w kolejnym terminalu `rosrun beginner_tutorials JCMD 1` (interpolacja liniowa) lub `rosrun beginner_tutorials JCMD 2` (interpolacja funkcjami sklejanymi) `teta1 teta2 teta3 czas`
 * Aby uruchomić interpolację układu w nowym terminalu wpisujemy `rosrun beginner_tutorials OINT` oraz następnie w kolejnym terminalu `rosrun beginner_tutorials OCMD x y z roll pitch yaw czas`
 # Grafy komunikacji:
-![](http://i.imgur.com/jHGQt6N.jpg)
+![](http://i.imgur.com/saFaLa0.png)
