@@ -1,5 +1,5 @@
 # Cel ćwiczenia:
-Stworzenie pakietu, który ma za zadanie interpolację ruchu.
+Stworzenie pakietu, który ma za zadanie wykonać interpolację ruchu.
 # Opis plików źródłowych:
 * **JINT_OINT.launch** - uruchamia oba węzły
 * **JCMD.cpp** - program pobierający dane do interpolacji ruchu manipulatora
